@@ -1,7 +1,5 @@
 Welcome to the Tekslate-Online-Training wiki!
 
-**Shift Your Career To SAP Platform With SAP ABAP Online Training**
-
 **SAP ABAP in Brief**:
 ABAP (Advanced Business Application Programming) is a programming language for developing applications for the SAP R/3 system, a widely-installed business application subsystem. ABAP is an event-driven programming language. User actions and system events control the execution of an application. SAP will run applications written using ABAP/4, the earlier ABAP version, as well as applications using ABAP Objects.
 
